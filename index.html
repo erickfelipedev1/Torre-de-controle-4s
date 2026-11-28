@@ -707,23 +707,22 @@ const FORMATS = [
 // PULSE_START
 const PULSE = {
   fetchedAt: "28/11/2026",
-  followers: 14592,
-  mediaCount: 409,
-  accountReach30dAvg: 17345,
-  newFollowersDayAvg: 73,
-  reachReelSet: 411,
-  followersDeltaText: "+14592 desde a última leitura",
-  mediaDeltaText: "409 novas desde a última leitura (0 → 409)",
+  followers: 0,
+  mediaCount: 0,
+  accountReach30dAvg: 16907,
+  newFollowersDayAvg: 70,
+  reachReelSet: 414,
+  followersDeltaText: "-14592 desde a última leitura",
+  mediaDeltaText: "-409 novas desde a última leitura (409 → 0)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 340 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (28/11):</b> <b>DADO</b>: a leitura de perfil voltou válida, com 14.592 seguidores (+26 sobre 14.566) e 409 mídias; o delta '+14592' e o '0 → 409' exibidos vêm da leitura zerada anterior e não são ganho real. Alcance médio da conta subiu para 17.345/dia (+1,5% sobre 17.095), aquisição foi a 73 seguidores/dia (+2,8% sobre 71) e o alcance por Reel foi a 411 (+1,7% sobre 404), a terceira alta seguida no Reel. <b>HIPÓTESE</b>: a recuperação conjunta de alcance e aquisição sugere que a queda da rodada passada foi oscilação e não perda estrutural, mas só mais uma leitura com mídias estáveis confirma.",
+  reachReelSetNote: "vs. 341 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (28/11):</b> <b>DADO</b>: a leitura de perfil veio zerada de novo (seguidores 0 e mídias 0), então o delta '-14592' e o '-409 novas' são artefato da API e não perda real; o último valor válido segue 14.592 seguidores e 409 mídias. Nas métricas que vieram válidas, o alcance médio da conta caiu para 16.907/dia (-2,5% sobre 17.345) e a aquisição para 70 seguidores/dia (-4,1% sobre 73), enquanto o alcance por Reel subiu para 414 (+0,7% sobre 411), a quarta alta seguida. <b>HIPÓTESE</b>: o Reel está sustentando o alcance mesmo com a conta oscilando, mas sem uma leitura de perfil válida não dá pra confirmar se a queda de aquisição é tendência ou ruído.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
 // REACH_30D_START
 const REACH_30D = [
-{d:"30/10",v:17772},
 {d:"31/10",v:20037},
 {d:"01/11",v:23653},
 {d:"02/11",v:25577},
@@ -751,24 +750,25 @@ const REACH_30D = [
 {d:"24/11",v:12232},
 {d:"25/11",v:21031},
 {d:"26/11",v:14255},
-{d:"27/11",v:11014},
-{d:"28/11",v:0}
+{d:"27/11",v:12881},
+{d:"28/11",v:0},
+{d:"28/11",v:2753}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"03/11",t:"Reel",reach:322},
-{d:"12/11",t:"Reel",reach:357},
-{d:"13/11",t:"Carrossel",reach:169},
-{d:"17/11",t:"Reel",reach:657},
-{d:"18/11",t:"Reel",reach:433},
-{d:"19/11",t:"Reel",reach:455},
-{d:"23/11",t:"Reel",reach:243},
-{d:"25/11",t:"Reel",reach:466},
-{d:"25/11",t:"Carrossel",reach:227},
-{d:"26/11",t:"Reel",reach:214},
-{d:"27/11",t:"Carrossel",reach:81}
+{d:"03/11",t:"Reel",reach:323},
+{d:"12/11",t:"Reel",reach:359},
+{d:"13/11",t:"Carrossel",reach:171},
+{d:"17/11",t:"Reel",reach:660},
+{d:"18/11",t:"Reel",reach:435},
+{d:"19/11",t:"Reel",reach:457},
+{d:"23/11",t:"Reel",reach:246},
+{d:"25/11",t:"Reel",reach:469},
+{d:"25/11",t:"Carrossel",reach:231},
+{d:"26/11",t:"Reel",reach:218},
+{d:"27/11",t:"Carrossel",reach:94}
 ];
 // RECENT_POSTS_END
 
