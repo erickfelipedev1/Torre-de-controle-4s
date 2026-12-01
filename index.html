@@ -706,24 +706,23 @@ const FORMATS = [
 // se a automação estiver ativa — a próxima rodada vai sobrescrever.
 // PULSE_START
 const PULSE = {
-  fetchedAt: "30/11/2026",
+  fetchedAt: "01/12/2026",
   followers: 0,
   mediaCount: 0,
-  accountReach30dAvg: 16439,
-  newFollowersDayAvg: 69,
-  reachReelSet: 385,
-  followersDeltaText: "-14714 desde a última leitura",
-  mediaDeltaText: "-409 novas desde a última leitura (409 → 0)",
+  accountReach30dAvg: 15930,
+  newFollowersDayAvg: 65,
+  reachReelSet: 426,
+  followersDeltaText: "+0 desde a última leitura",
+  mediaDeltaText: "0 novas desde a última leitura (0 → 0)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 345 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (30/11):</b> <b>DADO</b>: a leitura atual veio com 0 seguidores e 0 mídias, contra 14.714 e 409 na rodada anterior; isso não é perda real de audiência, e sim falha de leitura do perfil, então esses dois números ficam descartados. As métricas de insights seguem coerentes: alcance médio da conta em 16.439/dia (queda de 3,4% sobre 17.023), aquisição de 69 seguidores/dia (-1 sobre 70) e alcance por Reel em 385 (vs. 345 na janela anterior, +11,6%). <b>HIPÓTESE</b>: o recuo do alcance da conta com o Reel subindo sugere que o ganho está concentrado nos Reels e não na conta toda, mas só dá pra confirmar quando seguidores e mídias voltarem a ser lidos.",
+  reachReelSetNote: "vs. 350 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (01/12):</b> <b>DADO</b>: a leitura do perfil falhou de novo (0 seguidores e 0 mídias), então esses dois números seguem descartados. Nos insights, o alcance médio da conta caiu para 15.930/dia (-3,1% sobre 16.439), a aquisição foi para 65 seguidores/dia (-4 sobre 69) e o alcance por Reel subiu para 426 (+10,6% sobre 385). <b>HIPÓTESE</b>: o Reel puxando o alcance enquanto a conta e a aquisição recuam sugere que o formato atrai audiência que não vira seguidor, mas isso só se confirma quando seguidores e mídias voltarem a ser lidos.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
 // REACH_30D_START
 const REACH_30D = [
-{d:"02/11",v:25577},
 {d:"03/11",v:21037},
 {d:"04/11",v:24173},
 {d:"05/11",v:18661},
@@ -751,25 +750,26 @@ const REACH_30D = [
 {d:"27/11",v:12881},
 {d:"28/11",v:11780},
 {d:"29/11",v:15981},
-{d:"30/11",v:0},
-{d:"30/11",v:4635}
+{d:"30/11",v:14333},
+{d:"01/12",v:0},
+{d:"01/12",v:627}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"03/11",t:"Reel",reach:323},
-{d:"12/11",t:"Reel",reach:366},
-{d:"13/11",t:"Carrossel",reach:183},
-{d:"17/11",t:"Reel",reach:678},
-{d:"18/11",t:"Reel",reach:460},
-{d:"19/11",t:"Reel",reach:478},
-{d:"23/11",t:"Reel",reach:269},
-{d:"25/11",t:"Reel",reach:494},
-{d:"25/11",t:"Carrossel",reach:262},
-{d:"26/11",t:"Reel",reach:254},
-{d:"27/11",t:"Carrossel",reach:134},
-{d:"30/11",t:"Reel",reach:59}
+{d:"03/11",t:"Reel",reach:324},
+{d:"12/11",t:"Reel",reach:375},
+{d:"13/11",t:"Carrossel",reach:192},
+{d:"17/11",t:"Reel",reach:689},
+{d:"18/11",t:"Reel",reach:474},
+{d:"19/11",t:"Reel",reach:484},
+{d:"23/11",t:"Reel",reach:279},
+{d:"25/11",t:"Reel",reach:502},
+{d:"25/11",t:"Carrossel",reach:265},
+{d:"26/11",t:"Reel",reach:261},
+{d:"27/11",t:"Carrossel",reach:140},
+{d:"30/11",t:"Reel",reach:296}
 ];
 // RECENT_POSTS_END
 
