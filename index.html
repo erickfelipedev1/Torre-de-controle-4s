@@ -706,24 +706,23 @@ const FORMATS = [
 // se a automação estiver ativa — a próxima rodada vai sobrescrever.
 // PULSE_START
 const PULSE = {
-  fetchedAt: "02/12/2026",
+  fetchedAt: "03/12/2026",
   followers: 0,
   mediaCount: 0,
-  accountReach30dAvg: 15864,
-  newFollowersDayAvg: 64,
-  reachReelSet: 397,
+  accountReach30dAvg: 15627,
+  newFollowersDayAvg: 63,
+  reachReelSet: 368,
   followersDeltaText: "+0 desde a última leitura",
   mediaDeltaText: "0 novas desde a última leitura (0 → 0)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 535 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (02/12):</b> <b>DADO</b>: seguidores e mídias seguem em 0, ou seja, a leitura do perfil continua falhando e os dois números ficam descartados. O alcance médio da conta ficou praticamente estável em 15.864/dia (-0,4% sobre 15.930) e a aquisição foi para 64 seguidores/dia (-1), enquanto o alcance por Reel recuou para 397 (-6,8% sobre 426) e segue abaixo dos 535 da janela anterior. <b>HIPÓTESE</b>: o salto do Reel de ontem parece ter sido pontual, e a queda de alcance de conteúdo com conta estável sugere que o fôlego vem de fora dos Reels, mas só dá pra confirmar com seguidores e mídias lidos de novo.",
+  reachReelSetNote: "vs. 520 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (03/12):</b> <b>DADO</b>: seguidores e mídias continuam em 0, então a leitura do perfil segue quebrada e esses dois números não valem como sinal. O alcance médio da conta caiu para 15.627/dia (-1,5% sobre 15.864), a aquisição foi a 63 seguidores/dia (-1) e o alcance por Reel recuou de novo, para 368 (-7,3% sobre 397), já bem abaixo dos 520 da janela anterior. <b>HIPÓTESE</b>: a queda seguida do Reel indica desgaste do formato recente, mas só dá pra confirmar com seguidores e mídias lidos de volta.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
 // REACH_30D_START
 const REACH_30D = [
-{d:"04/11",v:24173},
 {d:"05/11",v:18661},
 {d:"06/11",v:18589},
 {d:"07/11",v:20179},
@@ -751,26 +750,27 @@ const REACH_30D = [
 {d:"29/11",v:15981},
 {d:"30/11",v:14333},
 {d:"01/12",v:17048},
-{d:"02/12",v:0},
-{d:"02/12",v:2630}
+{d:"02/12",v:14398},
+{d:"03/12",v:0},
+{d:"03/12",v:5282}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"03/11",t:"Reel",reach:326},
-{d:"12/11",t:"Reel",reach:377},
-{d:"13/11",t:"Carrossel",reach:196},
-{d:"17/11",t:"Reel",reach:693},
-{d:"18/11",t:"Reel",reach:480},
-{d:"19/11",t:"Reel",reach:492},
-{d:"23/11",t:"Reel",reach:290},
-{d:"25/11",t:"Reel",reach:515},
-{d:"25/11",t:"Carrossel",reach:281},
-{d:"26/11",t:"Reel",reach:270},
-{d:"27/11",t:"Carrossel",reach:152},
-{d:"30/11",t:"Reel",reach:335},
-{d:"01/12",t:"Carrossel",reach:93}
+{d:"12/11",t:"Reel",reach:379},
+{d:"13/11",t:"Carrossel",reach:199},
+{d:"17/11",t:"Reel",reach:696},
+{d:"18/11",t:"Reel",reach:486},
+{d:"19/11",t:"Reel",reach:495},
+{d:"23/11",t:"Reel",reach:298},
+{d:"25/11",t:"Reel",reach:524},
+{d:"25/11",t:"Carrossel",reach:291},
+{d:"26/11",t:"Reel",reach:284},
+{d:"27/11",t:"Carrossel",reach:167},
+{d:"30/11",t:"Reel",reach:350},
+{d:"01/12",t:"Carrossel",reach:118},
+{d:"02/12",t:"Reel",reach:257}
 ];
 // RECENT_POSTS_END
 
