@@ -706,34 +706,23 @@ const FORMATS = [
 // se a automação estiver ativa — a próxima rodada vai sobrescrever.
 // PULSE_START
 const PULSE = {
-  fetchedAt: "05/12/2026",
+  fetchedAt: "16/12/2026",
   followers: 0,
   mediaCount: 0,
-  accountReach30dAvg: 15323,
-  newFollowersDayAvg: 62,
-  reachReelSet: 323,
+  accountReach30dAvg: 14437,
+  newFollowersDayAvg: 61,
+  reachReelSet: 294,
   followersDeltaText: "+0 desde a última leitura",
   mediaDeltaText: "0 novas desde a última leitura (0 → 0)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 518 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (05/12):</b> <b>DADO</b>: seguidores e mídias seguem em 0, então a leitura do perfil continua quebrada e não serve de sinal. O alcance por Reel subiu para 323 (+3,5% sobre 312), a primeira alta depois de duas quedas seguidas, mas ainda fica cerca de 38% abaixo dos 518 da janela anterior; no mesmo dia o alcance da conta recuou para 15.323/dia (-1,7% sobre 15.584) e a aquisição caiu para 62 seguidores/dia (-3). <b>HIPÓTESE</b>: a queda dos Reels pode ter parado de acelerar, mas um único ponto não confirma piso, e o recuo da conta sugere que o ganho de outros formatos esfriou; só dá pra confirmar com mídias lidas de volta e o alcance por tipo de post.",
+  reachReelSetNote: "vs. 463 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (16/12):</b> <b>DADO</b>: seguidores e mídias seguem em 0, então a leitura do perfil continua quebrada e não serve de sinal. O alcance por Reel voltou a cair para 294 (-9% sobre 323), cerca de 36% abaixo dos 463 da janela anterior, e o alcance da conta recuou para 14.437/dia (-5,8% sobre 15.323), enquanto a aquisição ficou praticamente estável em 61 seguidores/dia (-1). <b>HIPÓTESE</b>: a alta de 323 na rodada passada foi oscilação, não virada de tendência, e a aquisição estável sugere que o funil de seguidores aguenta mesmo com menos alcance; só dá pra confirmar com mídias lidas de volta e o alcance por tipo de post.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
 // REACH_30D_START
 const REACH_30D = [
-{d:"07/11",v:20179},
-{d:"08/11",v:21507},
-{d:"09/11",v:15787},
-{d:"10/11",v:16794},
-{d:"11/11",v:20153},
-{d:"12/11",v:18252},
-{d:"13/11",v:15925},
-{d:"14/11",v:17281},
-{d:"15/11",v:15795},
-{d:"16/11",v:16393},
-{d:"17/11",v:18016},
 {d:"18/11",v:15190},
 {d:"19/11",v:15246},
 {d:"20/11",v:18612},
@@ -751,28 +740,46 @@ const REACH_30D = [
 {d:"02/12",v:14398},
 {d:"03/12",v:15004},
 {d:"04/12",v:15213},
-{d:"05/12",v:0},
-{d:"05/12",v:3211}
+{d:"05/12",v:14646},
+{d:"06/12",v:16592},
+{d:"07/12",v:14570},
+{d:"08/12",v:14177},
+{d:"09/12",v:14054},
+{d:"10/12",v:15064},
+{d:"11/12",v:13048},
+{d:"12/12",v:11839},
+{d:"13/12",v:15728},
+{d:"14/12",v:19370},
+{d:"15/12",v:18327},
+{d:"16/12",v:0},
+{d:"16/12",v:5309}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"12/11",t:"Reel",reach:383},
-{d:"13/11",t:"Carrossel",reach:202},
-{d:"17/11",t:"Reel",reach:703},
-{d:"18/11",t:"Reel",reach:489},
-{d:"19/11",t:"Reel",reach:498},
-{d:"23/11",t:"Reel",reach:305},
-{d:"25/11",t:"Reel",reach:531},
-{d:"25/11",t:"Carrossel",reach:295},
-{d:"26/11",t:"Reel",reach:300},
-{d:"27/11",t:"Carrossel",reach:177},
-{d:"30/11",t:"Reel",reach:361},
-{d:"01/12",t:"Carrossel",reach:132},
-{d:"02/12",t:"Reel",reach:306},
-{d:"03/12",t:"Carrossel",reach:101},
-{d:"04/12",t:"Reel",reach:137}
+{d:"17/11",t:"Reel",reach:759},
+{d:"18/11",t:"Reel",reach:517},
+{d:"19/11",t:"Reel",reach:535},
+{d:"23/11",t:"Reel",reach:346},
+{d:"25/11",t:"Reel",reach:588},
+{d:"25/11",t:"Carrossel",reach:349},
+{d:"26/11",t:"Reel",reach:386},
+{d:"27/11",t:"Carrossel",reach:212},
+{d:"30/11",t:"Reel",reach:403},
+{d:"01/12",t:"Carrossel",reach:192},
+{d:"02/12",t:"Reel",reach:402},
+{d:"03/12",t:"Carrossel",reach:206},
+{d:"04/12",t:"Reel",reach:290},
+{d:"07/12",t:"Reel",reach:290},
+{d:"08/12",t:"Reel",reach:100},
+{d:"08/12",t:"Carrossel",reach:172},
+{d:"09/12",t:"Reel",reach:411},
+{d:"10/12",t:"Reel",reach:248},
+{d:"11/12",t:"Carrossel",reach:131},
+{d:"14/12",t:"Reel",reach:288},
+{d:"15/12",t:"Reel",reach:320},
+{d:"16/12",t:"Carrossel",reach:28}
 ];
 // RECENT_POSTS_END
 
