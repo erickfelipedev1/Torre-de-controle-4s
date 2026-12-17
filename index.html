@@ -706,18 +706,18 @@ const FORMATS = [
 // se a automação estiver ativa — a próxima rodada vai sobrescrever.
 // PULSE_START
 const PULSE = {
-  fetchedAt: "16/12/2026",
-  followers: 0,
-  mediaCount: 0,
-  accountReach30dAvg: 14437,
-  newFollowersDayAvg: 61,
-  reachReelSet: 294,
-  followersDeltaText: "+0 desde a última leitura",
-  mediaDeltaText: "0 novas desde a última leitura (0 → 0)",
+  fetchedAt: "17/12/2026",
+  followers: 15758,
+  mediaCount: 422,
+  accountReach30dAvg: 14738,
+  newFollowersDayAvg: 64,
+  reachReelSet: 286,
+  followersDeltaText: "+15758 desde a última leitura",
+  mediaDeltaText: "422 novas desde a última leitura (0 → 422)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 463 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (16/12):</b> <b>DADO</b>: seguidores e mídias seguem em 0, então a leitura do perfil continua quebrada e não serve de sinal. O alcance por Reel voltou a cair para 294 (-9% sobre 323), cerca de 36% abaixo dos 463 da janela anterior, e o alcance da conta recuou para 14.437/dia (-5,8% sobre 15.323), enquanto a aquisição ficou praticamente estável em 61 seguidores/dia (-1). <b>HIPÓTESE</b>: a alta de 323 na rodada passada foi oscilação, não virada de tendência, e a aquisição estável sugere que o funil de seguidores aguenta mesmo com menos alcance; só dá pra confirmar com mídias lidas de volta e o alcance por tipo de post.",
+  reachReelSetNote: "vs. 449 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (17/12):</b> <b>DADO</b>: a leitura do perfil voltou, com 15.758 seguidores e 422 mídias, então agora há base real para comparar. O alcance por Reel seguiu em queda leve, 286 (-2,7% sobre 294), cerca de 36% abaixo dos 449 da janela anterior, enquanto o alcance da conta subiu para 14.738/dia (+2,1% sobre 14.437) e a aquisição foi a 64 seguidores/dia (+3). <b>HIPÓTESE</b>: a conta se sustenta por conteúdo que não é Reel, e a queda dos Reels parece estrutural, não ruído; só dá pra confirmar cruzando o alcance por tipo de post nas próximas rodadas.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
@@ -751,35 +751,34 @@ const REACH_30D = [
 {d:"13/12",v:15728},
 {d:"14/12",v:19370},
 {d:"15/12",v:18327},
-{d:"16/12",v:0},
-{d:"16/12",v:5309}
+{d:"16/12",v:14339},
+{d:"17/12",v:0}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"17/11",t:"Reel",reach:759},
-{d:"18/11",t:"Reel",reach:517},
-{d:"19/11",t:"Reel",reach:535},
-{d:"23/11",t:"Reel",reach:346},
-{d:"25/11",t:"Reel",reach:588},
-{d:"25/11",t:"Carrossel",reach:349},
-{d:"26/11",t:"Reel",reach:386},
-{d:"27/11",t:"Carrossel",reach:212},
-{d:"30/11",t:"Reel",reach:403},
-{d:"01/12",t:"Carrossel",reach:192},
-{d:"02/12",t:"Reel",reach:402},
-{d:"03/12",t:"Carrossel",reach:206},
-{d:"04/12",t:"Reel",reach:290},
-{d:"07/12",t:"Reel",reach:290},
+{d:"18/11",t:"Reel",reach:518},
+{d:"19/11",t:"Reel",reach:538},
+{d:"23/11",t:"Reel",reach:350},
+{d:"25/11",t:"Reel",reach:591},
+{d:"25/11",t:"Carrossel",reach:353},
+{d:"26/11",t:"Reel",reach:391},
+{d:"27/11",t:"Carrossel",reach:213},
+{d:"30/11",t:"Reel",reach:419},
+{d:"01/12",t:"Carrossel",reach:194},
+{d:"02/12",t:"Reel",reach:406},
+{d:"03/12",t:"Carrossel",reach:209},
+{d:"04/12",t:"Reel",reach:293},
+{d:"07/12",t:"Reel",reach:294},
 {d:"08/12",t:"Reel",reach:100},
-{d:"08/12",t:"Carrossel",reach:172},
-{d:"09/12",t:"Reel",reach:411},
-{d:"10/12",t:"Reel",reach:248},
-{d:"11/12",t:"Carrossel",reach:131},
-{d:"14/12",t:"Reel",reach:288},
-{d:"15/12",t:"Reel",reach:320},
-{d:"16/12",t:"Carrossel",reach:28}
+{d:"08/12",t:"Carrossel",reach:177},
+{d:"09/12",t:"Reel",reach:415},
+{d:"10/12",t:"Reel",reach:252},
+{d:"11/12",t:"Carrossel",reach:134},
+{d:"14/12",t:"Reel",reach:293},
+{d:"15/12",t:"Reel",reach:354},
+{d:"16/12",t:"Carrossel",reach:63}
 ];
 // RECENT_POSTS_END
 
