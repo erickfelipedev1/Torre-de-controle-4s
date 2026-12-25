@@ -707,23 +707,22 @@ const FORMATS = [
 // PULSE_START
 const PULSE = {
   fetchedAt: "25/12/2026",
-  followers: 16441,
-  mediaCount: 428,
-  accountReach30dAvg: 14835,
-  newFollowersDayAvg: 69,
-  reachReelSet: 320,
-  followersDeltaText: "+16441 desde a última leitura",
-  mediaDeltaText: "428 novas desde a última leitura (0 → 428)",
+  followers: 0,
+  mediaCount: 0,
+  accountReach30dAvg: 14521,
+  newFollowersDayAvg: 67,
+  reachReelSet: 321,
+  followersDeltaText: "-16441 desde a última leitura",
+  mediaDeltaText: "-428 novas desde a última leitura (428 → 0)",
   accountReach30dNote: "Média dos últ. 30 dias.",
   reachReelLabel: "Alcance médio/Reel · período atual",
-  reachReelSetNote: "vs. 349 na janela anterior.",
-  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (25/12):</b> <b>DADO</b>: a coleta de perfil voltou, com 16.441 seguidores e 428 mídias, então o zerado das leituras anteriores era falha de coleta, e os deltas de +16441 e 428 novas são artefato de comparação, não crescimento real. O alcance da conta subiu para 14.835/dia (era 14.691), a aquisição ficou estável em 69 seguidores/dia e o alcance por Reel foi a 320 (era 316), ainda abaixo dos 349 da janela anterior. <b>HIPÓTESE</b>: a alta gradual de alcance por quatro leituras seguidas sugere recuperação, mas o Reel ainda não alcançou a janela anterior e a variação é pequena demais pra chamar de tendência.",
+  reachReelSetNote: "vs. 350 na janela anterior.",
+  achadoHtml: "<b style='color:var(--pink)'>Achado atualizado (25/12):</b> <b>DADO</b>: a coleta de perfil falhou de novo, com followers e mediaCount em 0, então os deltas de -16441 seguidores e -428 mídias são artefato de leitura, não perda real. O alcance da conta caiu para 14.521/dia (era 14.835), a aquisição foi de 69 para 67 seguidores/dia e o alcance por Reel foi a 321 (era 320), ainda abaixo dos 350 da janela anterior. <b>HIPÓTESE</b>: a queda de alcance interrompe a sequência de altas e pode ser só oscilação normal, mas sem a leitura de perfil confiável não dá pra separar ruído de desaceleração.",
 };
 // PULSE_END
 // alcance diário de conta (misto) — últimos 30 dias, direto da API
 // REACH_30D_START
 const REACH_30D = [
-{d:"26/11",v:14255},
 {d:"27/11",v:12881},
 {d:"28/11",v:11780},
 {d:"29/11",v:15981},
@@ -751,35 +750,36 @@ const REACH_30D = [
 {d:"21/12",v:20473},
 {d:"22/12",v:16033},
 {d:"23/12",v:16807},
-{d:"24/12",v:12319},
-{d:"25/12",v:0}
+{d:"24/12",v:15396},
+{d:"25/12",v:0},
+{d:"25/12",v:1779}
 ];
 // REACH_30D_END
 // Reels + Carrossel publicados nos últimos 35 dias, com reach individual — direto da API
 // RECENT_POSTS_START
 const RECENT_POSTS = [
-{d:"26/11",t:"Reel",reach:425},
+{d:"26/11",t:"Reel",reach:426},
 {d:"27/11",t:"Carrossel",reach:230},
 {d:"30/11",t:"Reel",reach:449},
-{d:"01/12",t:"Carrossel",reach:217},
-{d:"02/12",t:"Reel",reach:448},
-{d:"03/12",t:"Carrossel",reach:242},
-{d:"04/12",t:"Reel",reach:333},
+{d:"01/12",t:"Carrossel",reach:218},
+{d:"02/12",t:"Reel",reach:449},
+{d:"03/12",t:"Carrossel",reach:243},
+{d:"04/12",t:"Reel",reach:334},
 {d:"07/12",t:"Reel",reach:341},
 {d:"08/12",t:"Reel",reach:100},
-{d:"08/12",t:"Carrossel",reach:215},
-{d:"09/12",t:"Reel",reach:461},
-{d:"10/12",t:"Reel",reach:312},
-{d:"11/12",t:"Carrossel",reach:185},
-{d:"14/12",t:"Reel",reach:354},
-{d:"15/12",t:"Reel",reach:434},
-{d:"16/12",t:"Carrossel",reach:146},
-{d:"17/12",t:"Reel",reach:302},
+{d:"08/12",t:"Carrossel",reach:216},
+{d:"09/12",t:"Reel",reach:463},
+{d:"10/12",t:"Reel",reach:313},
+{d:"11/12",t:"Carrossel",reach:186},
+{d:"14/12",t:"Reel",reach:355},
+{d:"15/12",t:"Reel",reach:435},
+{d:"16/12",t:"Carrossel",reach:147},
+{d:"17/12",t:"Reel",reach:305},
 {d:"19/12",t:"Reel",reach:459},
 {d:"21/12",t:"Reel",reach:175},
-{d:"22/12",t:"Reel",reach:193},
-{d:"23/12",t:"Carrossel",reach:66},
-{d:"24/12",t:"Carrossel",reach:235}
+{d:"22/12",t:"Reel",reach:194},
+{d:"23/12",t:"Carrossel",reach:72},
+{d:"24/12",t:"Carrossel",reach:276}
 ];
 // RECENT_POSTS_END
 
